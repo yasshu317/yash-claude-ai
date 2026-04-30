@@ -1,0 +1,10 @@
+{
+  "environment_variables": {
+    "KUBECONFIG": "~/.kube/config",
+    "DOCKER_CONFIG": "~/.docker/config.json"
+  },
+  "local_settings": {
+    "debug": true,
+    "error_notifications": false
+  }
+}
